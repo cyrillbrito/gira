@@ -1,0 +1,19 @@
+{
+  "name": "gira",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "gira": "./src/index.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^2.0.53",
+    "@inquirer/prompts": "^8.0.2",
+    "ai": "^5.0.106",
+    "commander": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}
